@@ -25,8 +25,8 @@
 
 ## 📊 GitHub Stats
 <p align="left">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=shaymorgan-dev&langs_count=6&theme=algolia" alt="GitHub Stats" />
-  <img src="https://github-stats-extended.vercel.app/api?username=shaymorgan-dev&rank_icon=github&show_icons=true&include_all_commits=true&theme=algolia" alt="Top Languages" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=shaymorgan-dev&langs_count=9&theme=algolia" alt="GitHub Stats" />
+  <img src="https://github-stats-extended.vercel.app/api?username=shaymorgan-dev&rank_icon=github&show=reviews%2Cdiscussions_started%2Cdiscussions_answered%2Cprs_merged%2Cprs_merged_percentage%2Cprs_commented%2Cprs_reviewed%2Cissues_commented%2Ccontributions%2Call_time_contribs&show_icons=true&include_all_commits=true&theme=algolia" />
 </p>
 
 ## Other
